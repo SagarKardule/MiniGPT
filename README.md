@@ -214,4 +214,4 @@ MiniGPT/
 - Press and Wolf, [Using the Output Embedding to Improve Language Models](https://arxiv.org/abs/1608.05859) (2017) explains weight tying.
 - TensorFlow documents [`tf.Module`](https://www.tensorflow.org/api_docs/python/tf/Module) for organizing variables and [`tf.GradientTape`](https://www.tensorflow.org/api_docs/python/tf/GradientTape) for automatic differentiation.
 
-**License** — No project license is included. Confirm the code, dataset, and checkpoint permissions before reuse or redistribution.
+**License** — MIT License.
